@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Terse reasoning and replies",
+    "description": "Shortens the model's reasoning and keeps replies concise and readable, without filler or invented jargon. Settings live on the Plugins page, and a reply-style dropdown scoped to the current session sits in the composer tool row.",
+    "detail": "docs/DETAIL.md"
+  }
+}
