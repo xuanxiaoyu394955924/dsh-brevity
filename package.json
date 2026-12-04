@@ -1,6 +1,6 @@
 {
   "name": "dsh-brevity",
-  "version": "1.2.8",
+  "version": "1.2.10",
   "description": "Terse reasoning and plain, readable replies via a late system-prompt section",
   "keywords": [
     "dsh-plugin",
@@ -41,8 +41,14 @@
     "README.md",
     "LICENSE"
   ],
-  "dependencies": {
-    "@deepseek-ai/schemastery": "^3.19.0"
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.2 || >=3.18.6-alpha.2 <4.0.0",
+    "react": "^18.3.1"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
   },
   "dsh": {
     "bundle": {
