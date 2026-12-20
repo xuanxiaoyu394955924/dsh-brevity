@@ -281,7 +281,7 @@ window.__ModuleLoader__.load({
 							color: 'var(--dsw-alias-label-tertiary)',
 						},
 					},
-					'回复风格 …',
+					'风格 …',
 				);
 			}
 
@@ -316,16 +316,17 @@ window.__ModuleLoader__.load({
 				'label',
 				{
 					title: own
-						? `本会话单独使用「${ownLabel}」，点击可改回跟随全局`
-						: `本会话跟随全局设置（${globalStyle}），点击可单独指定`,
+					? `本会话单独使用「${ownLabel}」，点击可改回跟随全局`
+					: `本会话跟随全局设置（${globalStyle}），点击可单独指定`,
 					style: {
 						display: 'inline-flex',
 						alignItems: 'center',
-						gap: '4px',
+						gap: '2px',
 						fontSize: '12px',
 						lineHeight: '18px',
 						cursor: 'pointer',
-						padding: '2px 4px 2px 8px',
+						padding: '2px 4px 2px 6px',
+						maxWidth: '132px',
 						borderRadius: '6px',
 						border: '0.5px solid '
 							+ (own ? 'var(--dsw-alias-state-business-primary)' : 'var(--dsw-alias-border-l3)'),
@@ -333,7 +334,7 @@ window.__ModuleLoader__.load({
 						color: own ? 'var(--dsw-alias-label-primary)' : 'var(--dsw-alias-label-tertiary)',
 					},
 				},
-				h('span', { style: { whiteSpace: 'nowrap' } }, '回复风格'),
+				h('span', { style: { whiteSpace: 'nowrap' } }, '风格'),
 				h(
 					'select',
 					{
@@ -345,6 +346,9 @@ window.__ModuleLoader__.load({
 							font: 'inherit',
 							fontSize: '12px',
 							lineHeight: '18px',
+							maxWidth: '100px',
+							overflow: 'hidden',
+							textOverflow: 'ellipsis',
 							cursor: sessionId === undefined ? 'default' : 'pointer',
 							border: 'none',
 							background: 'transparent',
@@ -353,7 +357,7 @@ window.__ModuleLoader__.load({
 							padding: '0 2px',
 						},
 					},
-					h('option', { value: '' }, `跟随全局（${globalStyle}）`),
+					h('option', { value: '' }, `全局·${globalStyle}`),
 					STYLES.map(([id, name]) => h('option', { key: id, value: id }, name)),
 				),
 			);
